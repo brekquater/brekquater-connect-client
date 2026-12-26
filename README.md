@@ -1,5 +1,20 @@
 # brekquater-connect-client
 
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=coverage)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Duplicated lines (%)](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+
+[![Reliability rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Security rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Maintainability rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+
+[![Reliability issues](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=software_quality_reliability_issues)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Security issues](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=software_quality_security_issues)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Maintainability issues](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=software_quality_maintainability_issues)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+
+[![Technical debt](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Lines of code](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+
 `@brekquater/connect`: signs people in and adds the token to calls to Brekquater APIs, the same way everywhere. The
 part for backends is [brekquater-connect-server](https://github.com/brekquater/brekquater-connect-server).
 

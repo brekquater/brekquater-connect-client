@@ -1,8 +1,10 @@
 name: CI
 
-# Pull requests only: they are the only way into master.
 on:
   pull_request:
+  # Sonar compares every pull request with master, so it has to know master.
+  push:
+    branches: [master]
 
 permissions:
   contents: read
@@ -20,16 +22,22 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # Sonar tells new code from old by the history.
+          fetch-depth: 0
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run typecheck
-      - run: npm test
+      - run: npm run coverage
       - run: npm run build
+      - name: Sonar
+        uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0.0
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
-  # The packed file, installed as an application would, on every Node version we support. Angular 21 runs on all of them.
+  # The packed file, used as an application would, on every Node version we support.
   package:
     name: Package on Node ${{ matrix.node }}
     runs-on: ubuntu-latest
@@ -46,15 +54,15 @@ jobs:
         with:
           node-version: 26
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run build
-      - run: mkdir "$RUNNER_TEMP/app" && npm pack --pack-destination "$RUNNER_TEMP/app" && cp test/package.mjs "$RUNNER_TEMP/app"
+      # Next to node_modules, so it finds the other packages in the versions of package-lock.json.
+      - run: |
+          mkdir -p app/node_modules/@brekquater/connect
+          tar xzf "$(npm pack --silent)" --strip-components=1 -C app/node_modules/@brekquater/connect
+          cp test/package.mjs app
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
           package-manager-cache: false
-      - working-directory: ${{ runner.temp }}/app
-        run: |
-          npm init --yes
-          npm install ./*.tgz oidc-client-ts react rxjs @angular/common@21 @angular/compiler@21 @angular/core@21
-          node package.mjs
+      - run: node app/package.mjs

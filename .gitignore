@@ -1,5 +1,6 @@
 node_modules/
 dist/
+coverage/
 *.tgz
 
 # Never in a public repository
