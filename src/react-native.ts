@@ -53,7 +53,7 @@ export function createAppConnect(options: AppOptions): AppConnect {
   const key = `brekquater.connect.${appId}`;
 
   const integrity = async (binding: string) =>
-    phone.integrityToken((await phone.sha256(binding)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''));
+    phone.integrityToken((await phone.sha256(binding)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, ''));
 
   const post = async <T>(path: string, body?: object): Promise<T> => {
     const response = await fetch(`${api}/v1/auth/${path}`, {
