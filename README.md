@@ -1,12 +1,27 @@
 # brekquater-connect-client
 
+[![CI](https://github.com/brekquater/brekquater-connect-client/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/brekquater/brekquater-connect-client/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/@brekquater/connect)](https://www.npmjs.com/package/@brekquater/connect)
+[![npm downloads](https://img.shields.io/npm/dm/@brekquater/connect)](https://www.npmjs.com/package/@brekquater/connect)
+[![Unpacked size](https://img.shields.io/npm/unpacked-size/@brekquater/connect)](https://www.npmjs.com/package/@brekquater/connect)
+[![Types](https://img.shields.io/npm/types/@brekquater/connect)](https://www.npmjs.com/package/@brekquater/connect)
+[![Node versions](https://img.shields.io/node/v/@brekquater/connect)](https://www.npmjs.com/package/@brekquater/connect)
+[![Licence](https://img.shields.io/github/license/brekquater/brekquater-connect-client?label=licence)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/brekquater/brekquater-connect-client)](https://github.com/brekquater/brekquater-connect-client/commits/master)
+
 [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=coverage)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Line coverage](https://img.shields.io/sonar/line_coverage/brekquater_brekquater-connect-client/master?server=https%3A%2F%2Fsonarcloud.io&label=Line%20coverage)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Branch coverage](https://img.shields.io/sonar/branch_coverage/brekquater_brekquater-connect-client/master?server=https%3A%2F%2Fsonarcloud.io&label=Branch%20coverage)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 [![Duplicated lines (%)](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 
 [![Reliability rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 [![Security rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 [![Maintainability rating](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=bugs)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
+[![Code smells](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 
 [![Reliability issues](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=software_quality_reliability_issues)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
 [![Security issues](https://sonarcloud.io/api/project_badges/measure?project=brekquater_brekquater-connect-client&metric=software_quality_security_issues)](https://sonarcloud.io/summary/new_code?id=brekquater_brekquater-connect-client)
