@@ -17,7 +17,8 @@ part for backends is [brekquater-connect-server](https://github.com/brekquater/b
 
 ## Install
 
-`npm install @brekquater/connect`, and `oidc-client-ts` too for a web application.
+`npm install @brekquater/connect`, and `oidc-client-ts` too for a web application. Works with Node 20.19 and newer; every
+change is tested on Node 20, 22, 24 and 26.
 
 ## A web application
 
