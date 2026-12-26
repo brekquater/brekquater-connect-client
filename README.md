@@ -64,6 +64,15 @@ chooses the libraries, so this package has none.
 2. After the merge, push the tag `v<version>` on `master`. The Release workflow uploads it.
 3. Approve it on npmjs.com. A published version cannot be changed any more.
 
+## Contributions
+
+We do not accept contributions here, so pull requests from others are closed. You are welcome to fork this repository and
+build your own packages from it, under the terms of the licence. Please publish them under your own name, not `@brekquater`.
+
+## Security
+
+Please report a vulnerability privately, as [SECURITY.md](SECURITY.md) describes, and never in a public issue.
+
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE).
