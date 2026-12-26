@@ -15,6 +15,10 @@ part for backends is [brekquater-connect-server](https://github.com/brekquater/b
 | `@brekquater/connect/react` | `useSignedIn`, for React and React Native |
 | `@brekquater/connect` | The session itself |
 
+## Install
+
+`npm install @brekquater/connect`, and `oidc-client-ts` too for a web application.
+
 ## A web application
 
 ```ts
@@ -53,6 +57,12 @@ chooses the libraries, so this package has none.
 ## Build
 
 `npm ci && npm run typecheck && npm test && npm run build`
+
+## Release
+
+1. Raise `version` with `npm version --no-git-tag-version <version>`, in a pull request.
+2. After the merge, push the tag `v<version>` on `master`. The Release workflow uploads it.
+3. Approve it on npmjs.com. A published version cannot be changed any more.
 
 ## Licence
 
