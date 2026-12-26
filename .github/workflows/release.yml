@@ -1,0 +1,40 @@
+name: Release
+
+# A tag such as v0.2.0 sends that version to npm. Nobody can install it until a maintainer approves it there with a
+# second factor. npm trusts this workflow by its file name, so there is no token to keep or to lose.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    name: Upload to npm for approval
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      # Proves to npm that this repository is asking, and signs where the package was built.
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # No cache: nothing from earlier builds can slip into a release.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Check that the tag matches the version
+        run: test "$GITHUB_REF_NAME" = "v$(node -p 'require("./package.json").version')"
+      # Scripts of other packages do not run in a job that may publish.
+      - run: npm ci --ignore-scripts
+      - run: npm run prepublishOnly
+      - run: npm stage publish --ignore-scripts
