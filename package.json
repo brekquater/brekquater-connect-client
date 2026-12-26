@@ -64,18 +64,18 @@
     }
   },
   "devDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/compiler": "21",
-    "@angular/core": "^21.0.0",
-    "@types/node": "24",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "jsdom": "^27.0.0",
+    "@angular/common": "^22.3.4",
+    "@angular/compiler": "^22.3.4",
+    "@angular/core": "^22.3.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
     "oidc-client-ts": "^3.5.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "rxjs": "^7.8.0",
-    "typescript": "~6.0.3",
-    "vitest": "5.1.2"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rxjs": "^7.8.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
